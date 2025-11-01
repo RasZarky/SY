@@ -1,0 +1,60 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background = "@drawable/yellowtech4_1"
+    tools:context=".MainActivity">
+
+   <RelativeLayout
+       android:layout_width="match_parent"
+       android:layout_height="match_parent"
+       >
+
+   <EditText
+       android:id="@+id/times"
+       android:layout_width="wrap_content"
+       android:layout_height="wrap_content"
+      android:textSize="20sp"
+       android:inputType="number"
+       android:textAlignment="center"
+       android:hint="Enter number of times to run"
+       android:layout_marginLeft="50dp"
+       android:layout_marginRight="50dp"
+      android:layout_marginTop="200dp"
+      android:background="@drawable/bg_2"/>
+
+   <TextView
+       android:id="@+id/amount"
+       android:layout_width="match_parent"
+       android:layout_height="30dp"
+      android:textSize="20sp"
+       android:layout_marginRight="20dp"
+       android:layout_marginLeft="20dp"
+       android:layout_alignParentEnd="true"
+       android:textAlignment="center"
+      android:layout_marginTop="100dp"
+      android:background="@drawable/bg_2"/>
+
+   <Button
+       android:id="@+id/get"
+       android:layout_width="match_parent"
+       android:layout_height="wrap_content"
+       android:layout_marginRight="100dp"
+       android:layout_marginLeft="100dp"
+       android:textSize="30sp"
+       android:layout_marginTop="300dp"
+      android:text="get"/>
+
+   <Button
+       android:id="@+id/getforothers"
+       android:layout_width="match_parent"
+       android:layout_height="wrap_content"
+       android:layout_marginRight="100dp"
+       android:layout_marginLeft="100dp"
+       android:textSize="30sp"
+       android:layout_marginTop="380dp"
+      android:text="get for others"/>
+   </RelativeLayout>
+</ScrollView>
